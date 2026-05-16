@@ -1,0 +1,10 @@
+START
+MOVE AL,6;
+MOVE AH,7;
+MOVE BL,@8;
+MOVE BH,#4;
+STOP;
+1
+2
+9
+3
